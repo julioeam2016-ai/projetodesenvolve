@@ -1,0 +1,20 @@
+
+{
+    "nome":"Julio Couto",
+    "data_nascimento":"02/07/1994",
+    "cpf":"123.456.789-00",
+    "e-mail":"julio.couto@example.com",
+    "telefone":"(11) 91234-5678",
+    "endereco":{
+        "rua":"Rua das Flores",
+        "numero":"123",
+        "bairro":"Jardim Primavera",
+        "cidade":"São Paulo",
+        "estado":"SP",
+        "cep":"01234-567"
+    },
+    "status_matricula":"ativo",
+    "duracao":60,
+    "modalidade":"presencial",
+    "curso":"Engenharia de Software",
+}
